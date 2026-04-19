@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubik's Cube Simulator</title>
+    <style>
+      html, body { margin: 0; padding: 0; overflow: hidden; background: #222; height: 100%; }
+      #app { width: 100vw; height: 100vh; }
+      canvas { display: block; }
+      #hint {
+        position: fixed; left: 8px; bottom: 8px;
+        color: #ccc; font-family: sans-serif; font-size: 12px; opacity: 0.75;
+        pointer-events: none; user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hint">背景/右ドラッグ: カメラ回転 / 面をホールド: 矢印表示 / 矢印方向へドラッグ: スライス回転 / ダブルクリック: マーク / T: 透過 / C: マーク全消去 / R: シャッフル / S: スクリーンショット</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
